@@ -53,13 +53,41 @@
 
 # for i in range(1,10):
 #     print(i)
-i=1
-while(i<=10):
-    print(i)
-    i =i+1
+# i=1
+# while(i<=10):
+#     print(i)
+#     i =i+1
 
-else:
-    print("loop terminated")
+# else:
+#     print("loop terminated")
+
+#variable declaration
+# a=5
+# b=6
+# c="python"
+# a=b=c=100
+# print(a,b,c)
+# type casting 
+# a=5
+# print(type(a))
+# print(type(str(a)))
+
+
+#2nd day
+
+# for i in range(5):
+#     print("hellow",i)
+
+# for i in range(1,10):
+#     print(i)
+
+#write a program to print the even number between 1 to 20
+
+# for i in range (1,21):
+#     if i%2==0:
+#         print(i)
+
+
 
 
 
